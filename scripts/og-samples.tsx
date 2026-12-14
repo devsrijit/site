@@ -20,7 +20,11 @@ const stress: PartCardInput[] = [
     name: "DUALSENSE",
     oneLiner: "A control surface for the PS5 DualSense controller in the browser, over WebHID.",
   },
-  { part: "SRJT-004", name: "ISLET", oneLiner: "A free, open-source Dynamic Island for the MacBook notch." },
+  {
+    part: "SRJT-004",
+    name: "THE RECORD",
+    oneLiner: "Small open models trained to ignore the instructions hidden in their tool results.",
+  },
 ];
 
 const save = async (file: string, res: Response) => {

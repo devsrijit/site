@@ -79,11 +79,11 @@ export const PINS: PinDef[] = [
   {
     n: 4,
     side: "L",
-    name: "ISLET",
+    name: "RECORD",
     tag: "SRJT-004",
     href: "/srjt-004",
     dest: "Datasheet p. 5",
-    desc: "A free, open source Dynamic Island for the MacBook notch.",
+    desc: "Small open models trained to ignore the instructions hidden in their tool results. My Halo Competition entry.",
     glyph: { kind: "inductor", ref: "L1" },
     end: "terminal",
   },
